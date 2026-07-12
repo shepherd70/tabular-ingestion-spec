@@ -4,7 +4,7 @@ Language-neutral schemas and conformance fixtures shared by tabular ingestion
 engines. The specification defines interchange and safety behavior; it contains no
 R or Python implementation code.
 
-Current release candidate: `1.0.0-rc.1`.
+Current release: `1.0.0`.
 
 ## Schemas
 
