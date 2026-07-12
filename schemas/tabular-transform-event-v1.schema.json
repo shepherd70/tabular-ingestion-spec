@@ -1,0 +1,21 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://tritonenv.com/schemas/tabular-transform-event-v1.schema.json",
+  "title": "Tabular transform event v1",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schema", "sequence", "operation", "disposition", "summary", "details"],
+  "properties": {
+    "schema": {"const": "tabular-transform-event/v1"},
+    "sequence": {"type": "integer", "minimum": 1},
+    "operation": {"type": "string", "pattern": "^[a-z][a-z0-9_]*$"},
+    "disposition": {"enum": ["automatic", "approved", "advisory"]},
+    "summary": {"type": "string", "minLength": 1},
+    "table": {"type": ["string", "null"]},
+    "columns": {"type": "array", "items": {"type": "string"}, "uniqueItems": true},
+    "source_rows": {"type": "array", "items": {"type": "integer", "minimum": 1}, "uniqueItems": true},
+    "before": {},
+    "after": {},
+    "details": {"type": "object"}
+  }
+}

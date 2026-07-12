@@ -1,0 +1,18 @@
+{
+  "schema": "tabular-conformance/v1",
+  "cases": [
+    {"id": "wrong_signature", "file": "wrong_signature.xlsx", "codes": ["signature_mismatch"], "strict_outcome": "reject", "review_outcome": "reject"},
+    {"id": "empty", "file": "empty.csv", "codes": ["empty_input"], "strict_outcome": "reject", "review_outcome": "reject"},
+    {"id": "duplicate_headers", "file": "duplicate_headers.csv", "codes": ["duplicate_header"], "strict_outcome": "reject", "review_outcome": "review"},
+    {"id": "blank_header", "file": "blank_header.csv", "codes": ["blank_header"], "strict_outcome": "reject", "review_outcome": "review"},
+    {"id": "headerless", "file": "headerless.csv", "codes": ["header_not_found"], "strict_outcome": "review", "review_outcome": "review"},
+    {"id": "mixed_dates", "file": "mixed_dates.csv", "codes": ["ambiguous_date"], "strict_outcome": "reject", "review_outcome": "review"},
+    {"id": "censored", "file": "censored_values.csv", "codes": [], "strict_outcome": "accept", "review_outcome": "accept"},
+    {"id": "numeric_metadata", "file": "numeric_metadata.csv", "codes": ["layout_ambiguous"], "strict_outcome": "review", "review_outcome": "review"},
+    {"id": "sparse_invalid", "file": "sparse_invalid.csv", "codes": ["unparseable_value"], "strict_outcome": "reject", "review_outcome": "review"},
+    {"id": "multi_header", "file": "multi_header.xlsx", "codes": [], "strict_outcome": "accept", "review_outcome": "accept"},
+    {"id": "excel_1904_dates", "file": "excel_1904_dates.xlsx", "codes": [], "strict_outcome": "accept", "review_outcome": "accept"},
+    {"id": "transposed", "file": "transposed.xlsx", "codes": [], "strict_outcome": "accept", "review_outcome": "accept"},
+    {"id": "formulas_merged", "file": "formulas_merged.xlsx", "codes": ["formula_present", "formula_gap"], "strict_outcome": "review", "review_outcome": "review"}
+  ]
+}

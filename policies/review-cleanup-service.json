@@ -1,0 +1,11 @@
+{
+  "schema": "tabular-policy/v1",
+  "name": "review-cleanup-service",
+  "duplicate_headers": "quarantine_or_reviewed_repair",
+  "blank_headers": "reviewed_repair",
+  "ambiguous_dates": "preserve_and_review",
+  "fuzzy_mapping": "advisory_only",
+  "row_deletion": "approved_only",
+  "unparseable_required_values": "review",
+  "requires_review_blocks_delivery": true
+}

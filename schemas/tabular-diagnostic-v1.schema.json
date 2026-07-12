@@ -1,0 +1,22 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://tritonenv.com/schemas/tabular-diagnostic-v1.schema.json",
+  "title": "Tabular diagnostic v1",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schema", "code", "severity", "stage", "message", "requires_review", "details"],
+  "properties": {
+    "schema": {"const": "tabular-diagnostic/v1"},
+    "code": {"type": "string", "pattern": "^[a-z][a-z0-9_]*$"},
+    "severity": {"enum": ["info", "warning", "error"]},
+    "stage": {"enum": ["intake", "read", "structure", "layout", "mapping", "coercion", "validation", "cache", "artifact", "delivery"]},
+    "message": {"type": "string", "minLength": 1},
+    "requires_review": {"type": "boolean"},
+    "table": {"type": ["string", "null"]},
+    "sheet": {"type": ["string", "null"]},
+    "column": {"type": ["string", "null"]},
+    "source_rows": {"type": "array", "items": {"type": "integer", "minimum": 1}, "uniqueItems": true},
+    "cells": {"type": "array", "items": {"type": "string"}, "uniqueItems": true},
+    "details": {"type": "object"}
+  }
+}

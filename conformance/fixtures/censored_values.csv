@@ -1,0 +1,5 @@
+analyte,result,detection_limit,upper_limit
+zinc,<0.01,0.01,
+copper,ND,0.05,
+bacteria,TNTC,,2420
+toxicity,>80,,80

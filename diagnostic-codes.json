@@ -1,0 +1,20 @@
+{
+  "schema": "tabular-diagnostic-registry/v1",
+  "codes": [
+    {"code": "signature_mismatch", "default_severity": "error", "stage": "intake"},
+    {"code": "empty_input", "default_severity": "error", "stage": "intake"},
+    {"code": "duplicate_header", "default_severity": "error", "stage": "structure"},
+    {"code": "blank_header", "default_severity": "warning", "stage": "structure"},
+    {"code": "header_not_found", "default_severity": "warning", "stage": "structure"},
+    {"code": "ambiguous_date", "default_severity": "warning", "stage": "coercion"},
+    {"code": "unparseable_value", "default_severity": "error", "stage": "coercion"},
+    {"code": "layout_ambiguous", "default_severity": "warning", "stage": "layout"},
+    {"code": "profile_stale", "default_severity": "error", "stage": "mapping"},
+    {"code": "cache_mismatch", "default_severity": "warning", "stage": "cache"},
+    {"code": "formula_present", "default_severity": "info", "stage": "intake"},
+    {"code": "formula_gap", "default_severity": "warning", "stage": "intake"},
+    {"code": "formula_inconsistent", "default_severity": "warning", "stage": "intake"},
+    {"code": "validation_failed", "default_severity": "error", "stage": "validation"},
+    {"code": "validation_skipped", "default_severity": "warning", "stage": "validation"}
+  ]
+}

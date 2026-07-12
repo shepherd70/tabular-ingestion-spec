@@ -1,0 +1,11 @@
+{
+  "schema": "tabular-policy/v1",
+  "name": "strict-environmental",
+  "duplicate_headers": "error",
+  "blank_headers": "error_when_populated",
+  "ambiguous_dates": "error",
+  "fuzzy_mapping": "advisory_only",
+  "row_deletion": "explicit_rule_only",
+  "unparseable_required_values": "error",
+  "requires_review_blocks_delivery": true
+}

@@ -1,0 +1,17 @@
+name: validate-spec
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+permissions: read-all
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python -m pip install jsonschema==4.26.0 openpyxl==3.1.5
+      - run: python tools/generate_xlsx_fixtures.py
+      - run: python tools/validate_spec.py
