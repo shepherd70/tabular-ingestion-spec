@@ -40,7 +40,7 @@
         "required": ["path", "format", "sha256", "row_count", "column_count", "schema_fingerprint"],
         "properties": {
           "path": {"type": "string", "minLength": 1},
-          "format": {"enum": ["csv", "xlsx", "parquet", "feather", "json", "rds"]},
+          "format": {"enum": ["csv", "tsv", "xlsx", "parquet", "feather", "json", "rds"]},
           "sha256": {"type": "string", "pattern": "^[a-f0-9]{64}$"},
           "row_count": {"type": "integer", "minimum": 0},
           "column_count": {"type": "integer", "minimum": 0},
